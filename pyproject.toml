@@ -1,0 +1,14 @@
+[project]
+name = "moment-lode"
+version = "0.1.0"
+description = "Local-first video moment miner for finding interesting clips buried in long footage."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+moment-lode = "moment_lode.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"

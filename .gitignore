@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local outputs
+moment_lode_report/
+scene_scout_report/
+reports/
+tmp/
+*.mp4
+*.mov
+*.mkv
+*.avi
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
